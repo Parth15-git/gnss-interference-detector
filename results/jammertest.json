@@ -1,0 +1,581 @@
+[
+ {
+  "type": "CW",
+  "power_dbm": 35.0,
+  "bw_mhz": 0.1,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10
+  }
+ },
+ {
+  "type": "CW",
+  "power_dbm": 47.0,
+  "bw_mhz": 0.1,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.1,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 15.0,
+  "bw_mhz": 20.0,
+  "n": 5,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "noise": 5
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 17.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 0.75,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 19.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 21.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 23.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 25.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 0.5
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 27.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 29.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 30.0,
+  "bw_mhz": 20.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.8,
+   "CNN": 1.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "noise": 10
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 31.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 33.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 35.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.25,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 37.0,
+  "bw_mhz": 20.0,
+  "n": 5,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.4,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 5
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 39.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 1.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 41.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 1.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 42.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 1.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 43.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 1.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 45.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.5,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "PRN",
+  "power_dbm": 47.0,
+  "bw_mhz": 20.0,
+  "n": 4,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.75,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "noise": 4
+  }
+ },
+ {
+  "type": "Spoofing",
+  "power_dbm": 0.0,
+  "bw_mhz": -1.0,
+  "n": 15,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 0.6666666666666666,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 15
+  }
+ },
+ {
+  "type": "Spoofing",
+  "power_dbm": 5.0,
+  "bw_mhz": 20.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 0.9,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10
+  }
+ },
+ {
+  "type": "Spoofing",
+  "power_dbm": 15.0,
+  "bw_mhz": -1.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10
+  }
+ },
+ {
+  "type": "Spoofing",
+  "power_dbm": 20.0,
+  "bw_mhz": -1.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10
+  }
+ },
+ {
+  "type": "Spoofing",
+  "power_dbm": 25.0,
+  "bw_mhz": -1.0,
+  "n": 31,
+  "alarm": {
+   "PSD peak": 0.5161290322580645,
+   "Spectral kurtosis": 0.03225806451612903,
+   "Autocorrelation": 0.3548387096774194,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.6774193548387096,
+   "CNN": 0.6774193548387096,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10,
+   "noise": 21
+  }
+ },
+ {
+  "type": "Spoofing",
+  "power_dbm": 28.0,
+  "bw_mhz": -1.0,
+  "n": 6,
+  "alarm": {
+   "PSD peak": 0.8333333333333334,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 1.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "noise": 6
+  }
+ },
+ {
+  "type": "Chirp",
+  "power_dbm": -50.0,
+  "bw_mhz": 80.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10
+  }
+ },
+ {
+  "type": "Chirp",
+  "power_dbm": 25.0,
+  "bw_mhz": 30.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.5,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 0.5,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "chirp": 9,
+   "clean": 1
+  }
+ },
+ {
+  "type": "Triang",
+  "power_dbm": 30.0,
+  "bw_mhz": 80.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 10
+  }
+ },
+ {
+  "type": "Meac+PRN",
+  "power_dbm": 40.0,
+  "bw_mhz": 20.0,
+  "n": 6,
+  "alarm": {
+   "PSD peak": 0.0,
+   "Spectral kurtosis": 0.16666666666666666,
+   "Autocorrelation": 0.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 0.0,
+   "CNN": 0.0,
+   "Centre-frequency tone": 1.0
+  },
+  "cnn_type": {
+   "clean": 6
+  }
+ },
+ {
+  "type": "Chirp+PRN",
+  "power_dbm": 35.0,
+  "bw_mhz": 20.0,
+  "n": 10,
+  "alarm": {
+   "PSD peak": 1.0,
+   "Spectral kurtosis": 1.0,
+   "Autocorrelation": 1.0,
+   "All statistics (anomaly)": 1.0,
+   "Random forest": 1.0,
+   "CNN": 1.0,
+   "Centre-frequency tone": 0.0
+  },
+  "cnn_type": {
+   "chirp": 5,
+   "pulsed": 5
+  }
+ }
+]

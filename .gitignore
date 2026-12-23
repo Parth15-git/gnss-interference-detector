@@ -1,0 +1,7 @@
+data/
+models/*.pkl
+/demo.png
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
